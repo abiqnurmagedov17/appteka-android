@@ -62,3 +62,20 @@ Report bugs or request features in [Issues](https://github.com/solkin/appteka-an
 ### License
 
 Licensed under [GNU GPL v3.0 or later](LICENSE.txt).
+
+## Credits & License
+
+This fork is maintained by **Abiqnurmagedov17**.
+
+- **Appteka** — original application by Igor Solkin / TomClaw Software
+  (https://github.com/solkin/appteka-android), licensed under GPL-3.0.
+  This fork remains under GPL-3.0; see `LICENSE.txt`.
+- **Komi Store** — the manga visual language (paper/ink palette, panel,
+  stamp and screentone patterns) is adapted from the Manga personality of
+  Komi Store (https://github.com/komi-store/komi-store), licensed under
+  Apache-2.0. Design tokens and component patterns were adapted to Android
+  Views; the UI design is credited to Komi Store and is not claimed as
+  original work of this fork.
+  Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0
+- **Anton font** — Copyright 2020 The Anton Project Authors, SIL Open
+  Font License 1.1.
