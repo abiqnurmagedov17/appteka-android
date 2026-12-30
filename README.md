@@ -1,23 +1,18 @@
 ## <img src="app/src/main/ic_launcher-web.png" alt="" width="48" height="48" align="absmiddle"> Appteka
 
-Android client for [Appteka](https://appteka.store), an open marketplace for Android apps from indie developers and the community.
+A manga-styled fork of the Android client for [Appteka](https://appteka.store), an open marketplace for Android apps from indie developers and the community. The interface is adapted from the Manga personality of [Komi Store](https://github.com/komi-store/komi-store), with paper-and-ink panels, stamps, and screentone patterns. This fork is maintained by **Abiqnurmagedov17**; the app itself is simply called **Appteka**.
 
 <p>
-  <a href="https://appteka.store"><img src="https://img.shields.io/badge/dynamic/json?color=32A304&label=Appteka&query=%24.newer.ver_name&url=https%3A%2F%2Fappteka.store%2Fapi%2F1%2Fupdate%3Fbuild%3D1" alt="Appteka" height="20"></a>
-  <a href="https://apt.izzysoft.de/packages/com.tomclaw.appsend"><img src="https://img.shields.io/endpoint?url=https://apt.izzysoft.de/fdroid/api/v1/shield/com.tomclaw.appsend&label=IzzyOnDroid" alt="IzzyOnDroid" height="20"></a>
   <a href="LICENSE.txt"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPLv3" height="20"></a>
 </p>
 
-<p>
-  <img src="art/main.jpg" alt="Store" width="200">
-  <img src="art/app.jpg" alt="App details" width="200">
-  <img src="art/profile.jpg" alt="Profile" width="200">
-  <img src="art/topics.jpg" alt="Discussions" width="200">
-</p>
+> Screenshots of the manga interface are coming soon. The images in `art/` still show the upstream Appteka design, not this fork.
 
 ### Download
 
-Available on [appteka.store](https://appteka.store), [IzzyOnDroid](https://apt.izzysoft.de/packages/com.tomclaw.appsend), and [GitHub Releases](https://github.com/solkin/appteka-android/releases). Requires Android 6.0+ (API 23).
+Fork releases are published on this repository's [Releases](https://github.com/abiqnurmagedov17/appteka-android/releases) page, versioned as `24.0-manga.x`. The fork uses the package name `com.abiqdev.appteka.manga`, so it can be installed alongside the original Appteka app. Requires Android 6.0+ (API 23).
+
+The original Appteka app is available on [appteka.store](https://appteka.store), [IzzyOnDroid](https://apt.izzysoft.de/packages/com.tomclaw.appsend), and the [upstream GitHub Releases](https://github.com/solkin/appteka-android/releases).
 
 ### Features
 
@@ -26,6 +21,8 @@ Available on [appteka.store](https://appteka.store), [IzzyOnDroid](https://apt.i
 - Extract and back up APKs from installed apps, including system apps.
 - Rate apps, write reviews, follow publishers, and discuss apps in real-time chat.
 - Manage favorites, downloads, and installed apps.
+- Manga interface adapted from Komi Store: paper panels, ink borders, stamps, and screentone patterns.
+- Look & Feel settings with three papers — Day, Night, and Nord — and five accents: Crimson, Cobalt, Sun, Frost, and Mono.
 
 ### Security & Legal
 
@@ -47,7 +44,7 @@ For a signed release build, provide `storeFile` (relative to the repo root), `st
 ./gradlew assembleRelease
 ```
 
-Built APKs are placed in `app/build/outputs/apk/<buildType>/appteka-<versionName>-<versionCode>.apk`.
+Fork releases are signed with this fork's own keystore, so they install over earlier fork builds but not over the original Appteka app. Built APKs are placed in `app/build/outputs/apk/<buildType>/appteka-<versionName>-<versionCode>.apk`.
 
 ### Codebase
 
@@ -57,15 +54,11 @@ Built APKs are placed in `app/build/outputs/apk/<buildType>/appteka-<versionName
 
 ### Contributing
 
-Report bugs or request features in [Issues](https://github.com/solkin/appteka-android/issues), or open a pull request. Translations live in `app/src/main/res/values-*/strings.xml`.
+Report bugs in this fork's manga interface in this repository's [Issues](https://github.com/abiqnurmagedov17/appteka-android/issues). Bugs in the original Appteka app or the Appteka service belong in the [upstream Issues](https://github.com/solkin/appteka-android/issues). Translations live in `app/src/main/res/values-*/strings.xml`.
 
-### License
+### Credits & License
 
-Licensed under [GNU GPL v3.0 or later](LICENSE.txt).
-
-## Credits & License
-
-This fork is maintained by **Abiqnurmagedov17**.
+This fork is maintained by **Abiqnurmagedov17** and is licensed under [GNU GPL v3.0 or later](LICENSE.txt).
 
 - **Appteka** — original application by Igor Solkin / TomClaw Software
   (https://github.com/solkin/appteka-android), licensed under GPL-3.0.
