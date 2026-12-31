@@ -6,9 +6,7 @@ A manga-styled fork of the Android client for [Appteka](https://appteka.store), 
   <a href="LICENSE.txt"><img src="https://img.shields.io/badge/License-GPLv3-blue.svg" alt="License: GPLv3" height="20"></a>
 </p>
 
-<p>
-  <img src="art/manga-home.jpg" alt="Appteka manga home screen, Day paper" width="280">
-</p>
+<table><tr><td align="center"><img src="art/manga-home-crimson.jpg" alt="Appteka manga home screen, Crimson accent" width="280"><br><em>Crimson accent</em></td><td align="center"><img src="art/manga-home-green.jpg" alt="Appteka manga home screen, Appteka green accent" width="280"><br><em>Appteka green accent</em></td></tr></table>
 
 ### Download
 
